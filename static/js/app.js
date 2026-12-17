@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".message").forEach(m=>{setTimeout(()=>{m.style.transition="opacity .5s";m.style.opacity="0";},4500);});});
